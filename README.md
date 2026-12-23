@@ -264,15 +264,13 @@ Forward kinematics for an RRR manipulator using the Denavit-Hartenberg conventio
 
 </div>
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="28" alt="snake"/> Contribution snake
+### <a href="https://21st.dev/@kedhareswer/components/contribution-skyline">3D Contribution Skyline</a>
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragylucky/Pragylucky/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pragylucky/Pragylucky/output/github-snake.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Pragylucky/Pragylucky/output/github-snake-dark.svg"/>
-</picture>
+  <img src="assets/contribution-skyline.svg" width="100%" alt="Static 3D isometric GitHub contribution heatmap"/>
 </div>
+
+<p align="center"><sub>Static snapshot · <a href="https://21st.dev/@kedhareswer/components/contribution-skyline">component reference</a></sub></p>
 
 <div align="center">
 
