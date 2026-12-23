@@ -267,10 +267,10 @@ Forward kinematics for an RRR manipulator using the Denavit-Hartenberg conventio
 ### <a href="https://21st.dev/@kedhareswer/components/contribution-skyline">3D Contribution Skyline</a>
 
 <div align="center">
-  <img src="assets/contribution-skyline.svg" width="100%" alt="Static 3D isometric GitHub contribution heatmap"/>
+  <img src="assets/contribution-skyline.svg" width="100%" alt="Animated GitHub contribution calendar transforming into a 3D isometric skyline"/>
 </div>
 
-<p align="center"><sub>Static snapshot · <a href="https://21st.dev/@kedhareswer/components/contribution-skyline">component reference</a></sub></p>
+<p align="center"><sub>Animated 2D → 3D SVG · <a href="https://21st.dev/@kedhareswer/components/contribution-skyline">component reference</a></sub></p>
 
 <div align="center">
 
